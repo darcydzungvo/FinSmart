@@ -6,17 +6,17 @@ button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;curs
 @media(max-width:700px){.shell{padding:13px 11px 30px}.card{padding:15px}.grid2,.grid3{grid-template-columns:1fr}.hero{padding:22px 18px}.hero.short h1{font-size:22px}.choice{padding:12px}.donut-holder svg{min-width:590px}.progress span{font-size:11px}.stat strong{font-size:19px}.card h2{font-size:18px}.grid3.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3.stats-grid .stat:last-child{grid-column:1/-1}}
 body.embedded .header{display:none}body.embedded .shell{padding-top:2px}</style></head><body>
 <main class="shell"><header class="header"><div class="brand">Fin<span>Smart</span> <span class="chip">Money Lab</span></div><a class="back" href="./index.html" onclick="if(window.parent!==window && window.parent.finSmartReturnFromMoneyLab){window.parent.finSmartReturnFromMoneyLab();return false}" aria-label="Quay về ứng dụng FinSmart">← Về FinSmart</a><span class="chip">Học bằng tiền ảo · Không có giao dịch thật</span></header>
-<section class="stage active" id="stageWelcome"><div class="hero"><span class="eyebrow">THỬ THÁCH ĐẦU TIÊN</span><h1>Bạn có quản lý được 8 triệu đồng trong 4 tuần?</h1><p>Hãy trải nghiệm tháng lương đầu tiên. Bạn sẽ lập kế hoạch, quyết định chi tiêu và xem số tiền thay đổi qua từng tuần.</p></div><div class="card"><h2>Bạn sẽ trải nghiệm điều gì?</h2><div class="grid3"><div class="stat"><strong>8.000.000 ₫</strong><small>Thu nhập sau thuế (tiền ảo)</small></div><div class="stat"><strong>4 tuần</strong><small>12 quyết định tài chính</small></div><div class="stat"><strong>Biểu đồ sống</strong><small>Chi tiêu, tiền tiết kiệm và nợ</small></div></div><p class="quick-guide">Không có điểm trừ nếu chọn một phương án. Mỗi quyết định đều có tác động và giải thích để bạn thử cách khác.</p><button class="btn" id="startWelcome">Bắt đầu thử thách →</button></div></section>
+<section class="stage active" id="stageWelcome"><div class="hero"><span class="eyebrow">THỬ THÁCH ĐẦU TIÊN</span><h1>Bạn có quản lý được 8 triệu đồng trong 4 tuần?</h1><p>Hãy trải nghiệm tháng lương đầu tiên. Bạn sẽ lập kế hoạch, quyết định chi tiêu và xem số tiền thay đổi qua từng tuần.</p></div><div class="card"><h2>Bạn sẽ trải nghiệm điều gì?</h2><div class="grid3"><div class="stat"><strong>8.000.000 ₫</strong><small>Thu nhập sau thuế (tiền ảo)</small></div><div class="stat"><strong>4 tuần</strong><small>12 quyết định tài chính</small></div><div class="stat"><strong>Biểu đồ sống</strong><small>Chi tiêu, tiền tiết kiệm và nợ</small></div></div><p class="quick-guide">Không có điểm trừ nếu chọn một phương án. Mỗi quyết định đều có tác động và giải thích để bạn thử cách khác.</p><p class="small muted" id="accountIntro">Tiền và các giao dịch trong tài khoản ảo sẽ được dùng chung khi bạn mở thử thách từ FinSmart.</p><div class="btnrow"><button class="btn" id="startWelcome">Lập ngân sách và bắt đầu →</button><button class="btn secondary hidden" id="nextSalary">Nhận lương tháng mới (+8.000.000 ₫)</button></div><p class="small muted hidden" id="salaryNotice"></p></div></section>
 <section class="stage" id="stageBudget"><button class="back" id="budgetBack">← Giới thiệu</button><div class="hero short"><span class="eyebrow">BƯỚC 1 · LẬP NGÂN SÁCH</span><h1>Tháng này bạn sẽ dùng tiền thế nào?</h1><p>Điều chỉnh các khoản tiền theo hoàn cảnh của mình rồi quan sát 50/30/20 thay đổi.</p></div>
 <div class="card"><h2>So sánh ngân sách của bạn với 50/30/20</h2><p class="small muted">Vòng trong: tỷ lệ gợi ý. Vòng ngoài: khoản tiền bạn chọn. Đây là hướng dẫn linh hoạt, không phải điểm thi.</p><div id="comparisonDonut" class="donut-holder" aria-live="polite"></div><p id="budgetExplanation" class="hint"></p></div>
-<div class="card"><h2>Phân bổ 8 triệu đồng</h2><div id="budgetControls"></div><p id="budgetTotals" class="hint" role="status"></p><button class="btn" id="confirmBudget">Áp dụng kế hoạch và sang tuần 1 →</button></div></section>
-<section class="stage" id="stageChallenge"><div class="section-nav"><button id="tabDecision" class="active">Thử thách tuần này</button><button id="tabDashboard">Biểu đồ của bạn</button><button id="tabBudget">Ngân sách ban đầu</button></div>
+<div class="card"><h2>Phân bổ 8 triệu đồng</h2><div id="budgetControls"></div><p id="budgetTotals" class="hint" role="status"></p><button class="btn" id="confirmBudget">Chuyển tiền theo kế hoạch và sang tuần 1 →</button><p class="small muted" id="sharedBudgetNotice">Tiền từ thử thách được chuyển từ tài khoản thanh toán thực tế trong Money Lab. Tiền ở các tài khoản ảo khác không tự đặt lại.</p></div></section>
+<section class="stage" id="stageChallenge"><div class="section-nav"><button id="tabDecision" class="active">Thử thách tuần này</button><button id="tabDashboard">Biểu đồ của bạn</button><button id="tabBudget">Xem phân bổ ngân sách theo phần trăm</button></div>
 <div id="challengeMain"><div class="hero short"><span class="eyebrow" id="weekEyebrow">TUẦN 1 / 4</span><h1 id="weekTitle">Bắt đầu tháng lương đầu tiên</h1><p id="weekIntro"></p></div>
 <div class="progress" id="weekProgress"></div><div class="grid3 stats-grid" id="runningStats"></div>
 <div id="questionPanel" class="card"><span class="eyebrow" id="decisionCounter"></span><div class="event-icon" id="decisionIcon"></div><h2 id="decisionTitle"></h2><p id="decisionText"></p><div class="choice-grid" id="choices"></div><div id="decisionFeedback" class="feedback hidden" role="status"></div><div class="btnrow"><button id="confirmChoice" class="btn" disabled>Xem tác động</button><button id="nextChoice" class="btn hidden">Quyết định tiếp theo →</button></div></div>
 <div id="weekRecap" class="card hidden"><h2 id="recapTitle"></h2><p id="recapText"></p><div class="grid3 stats-grid" id="recapStats"></div><div class="btnrow"><button class="btn" id="continueWeek">Sang tuần tiếp theo →</button><button class="btn secondary" id="recapCharts">Xem biểu đồ</button></div></div></div>
 <div id="dashboardPanel" class="hidden"><div class="card"><h2>Chi tiêu theo tuần</h2><p class="small muted">Đường xanh là thu nhập tháng (nhận đầu tháng); đường vàng là chi tiêu lũy kế. Vượt đường thu nhập nghĩa là dòng tiền tháng âm.</p><div class="chart-container" id="spendingTrend"></div></div><div class="card"><h2>Quỹ tiết kiệm thay đổi thế nào?</h2><p class="small muted">Tiết kiệm có thể giảm khi bạn dùng quỹ khẩn cấp để bù khoản thiếu. Tiền đầu tư được theo dõi riêng.</p><div class="chart-container" id="savingTrend"></div></div><div class="card"><h2>Tình hình tài chính của bạn</h2><div class="grid3 stats-grid" id="dashboardStats"></div><h3>Các quyết định đã thực hiện</h3><ul class="detail-list" id="decisionHistory"></ul></div><button class="btn secondary" id="backFromChart">← Tiếp tục thử thách</button></div>
-<div id="budgetReview" class="hidden"><div class="card"><h2>Ngân sách bạn đã chọn</h2><p class="small muted">Vòng trong là gợi ý 50/30/20; vòng ngoài là kế hoạch ban đầu của bạn.</p><div class="donut-holder" id="reviewDonut"></div><p id="reviewBudgetText" class="hint"></p></div><button class="btn secondary" id="backFromBudget">← Tiếp tục thử thách</button></div></section>
+<div id="budgetReview" class="hidden"><div class="card"><h2>Phân bổ tài chính hiện tại theo phần trăm</h2><p class="small muted">Biểu đồ cập nhật sau mỗi quyết định trong thử thách. Vòng trong là gợi ý 50/30/20; vòng ngoài thể hiện tiền đã chi cho thiết yếu và mong muốn, số dư tiết kiệm/đầu tư và tiền mặt còn lại, tính theo thu nhập tháng 8 triệu đồng.</p><div class="donut-holder" id="reviewDonut" aria-live="polite"></div><p id="reviewBudgetText" class="hint" role="status"></p></div><button class="btn secondary" id="backFromBudget">← Tiếp tục thử thách</button></div></section>
 <section class="stage" id="stageFinished"><div class="hero"><span class="eyebrow">HOÀN THÀNH THỬ THÁCH</span><h1>Bạn đã đi qua 4 tuần!</h1><p>Cùng xem các quyết định ảnh hưởng đến dòng tiền, tiết kiệm và mức nợ như thế nào.</p></div><div class="card"><h2>Kết quả tháng đầu tiên</h2><div class="grid3 stats-grid" id="finalStats"></div><div id="finalFeedback" class="hint" style="margin-top:16px"></div></div><div class="grid2"><div class="card"><h2>Chi tiêu lũy kế</h2><div id="finalSpendingChart" class="chart-container"></div></div><div class="card"><h2>Tiết kiệm qua 4 tuần</h2><div id="finalSavingChart" class="chart-container"></div></div></div><div class="card"><h2>Thử lại để khám phá lựa chọn khác</h2><p>Bạn có thể đổi ngân sách, chi tiêu ít hơn hoặc dùng quỹ khẩn cấp và so sánh kết quả.</p><div class="btnrow"><button class="btn" id="tryAgain">Thử lại từ đầu</button><button class="btn secondary" id="viewFinalChoices">Xem các quyết định</button></div><ul class="detail-list hidden" id="finalChoices"></ul></div></section>
 <footer class="foot">Money Lab là mô phỏng học tập. Mọi khoản tiền, nợ và các tình huống là giả lập; ứng dụng không kết nối ngân hàng hoặc thị trường chứng khoán. Không dùng dữ liệu cá nhân. Bản demo lưu trạng thái trên trình duyệt thiết bị để bạn có thể tiếp tục sau khi tải lại.</footer></main><script>
 const income=8000000;
@@ -26,7 +26,12 @@ const budgetLabels=['Nhà ở','Ăn uống','Đi lại','Quỹ khẩn cấp','Gi
 const budgetIcons=['🏠','🍜','🚌','🛟','🎮','📈'];
 const initial=[2400000,1600000,800000,1200000,800000,1200000];
 const colours={needs:'#168a57',wants:'#f3bd48',future:'#3889b9',unallocated:'#d4dcd6'};
-const STORAGE='finsmart-moneylab-weekly-v1';
+const STORAGE='finsmart-moneylab-weekly-shared-v2';
+const connected = window.parent !== window;
+let ledgerConnected = !connected;
+let pendingAction = null;
+const newRunId = () => 'run-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10);
+
 const decisions=[
  {week:1,icon:'🏠',title:'Đến hạn trả tiền phòng',body:'Bạn cần thanh toán tiền phòng tháng này. Có thể ở chỗ hiện tại hoặc chuyển sang phòng ghép rẻ hơn nhưng xa hơn.',choices:[{label:'Ở lại phòng hiện tại',description:'Thuận tiện đi học hoặc đi làm',cost:2400000,category:'needs',explain:'Giữ phòng thuận tiện giúp tiết kiệm thời gian, nhưng tiền nhà chiếm 30% thu nhập.'},{label:'Chuyển sang phòng ghép',description:'Tiết kiệm tiền thuê nhưng cần tính chi phí đi lại',cost:1700000,category:'needs',explain:'Bạn tiết kiệm 700.000 ₫ tiền thuê. Tuy nhiên chỗ ở xa có thể làm tăng chi phí đi lại.'},{label:'Ở ghép với người quen',description:'Chia sẻ tiền phòng, nhưng giảm không gian riêng',cost:2000000,category:'needs',explain:'Giảm 400.000 ₫ tiền thuê giúp dành thêm cho các mục tiêu khác.'}]},
  {week:1,icon:'🍜',title:'Mua thực phẩm tuần đầu',body:'Bạn cần chuẩn bị bữa ăn trong tuần. Một số lựa chọn tiện lợi hơn nhưng tốn tiền.',choices:[{label:'Mua đồ ăn ngoài hầu hết các bữa',description:'Nhanh và tiện, chi phí cao hơn',cost:750000,category:'needs',explain:'Ăn ngoài thường xuyên có thể làm tăng ngân sách ăn uống, dù tiết kiệm công chuẩn bị.'},{label:'Đi chợ và nấu ăn',description:'Cần thời gian nhưng kiểm soát tiền tốt',cost:400000,category:'needs',explain:'Bạn tiết kiệm được một phần chi phí và dễ kiểm soát số tiền chi mỗi tuần.'},{label:'Kết hợp nấu ăn và ăn ngoài',description:'Cân bằng thời gian và chi phí',cost:550000,category:'needs',explain:'Kế hoạch kết hợp có thể phù hợp nếu bạn theo dõi chi phí thực tế.'}]},
@@ -42,7 +47,7 @@ const decisions=[
  {week:4,icon:'📚',title:'Có khóa học kỹ năng mới',body:'Khóa học này có thể giúp ích cho công việc, nhưng bạn cần xem lại tiền còn lại.',choices:[{label:'Đăng ký khóa học ngay',description:'Chi 900.000 ₫',cost:900000,category:'future',explain:'Học tập có thể là khoản đầu tư cho bản thân, nhưng cần cân nhắc thời điểm và khả năng chi trả.'},{label:'Chọn khóa học miễn phí trước',description:'Chi 0 ₫',cost:0,category:'future',explain:'Bạn có thể tìm hiểu và đánh giá nhu cầu trước khi chi tiền cho khóa học trả phí.'},{label:'Chọn khóa học ngắn hơn',description:'Chi 300.000 ₫',cost:300000,category:'future',explain:'Một lựa chọn chi phí thấp có thể phù hợp để thử nhu cầu thực tế.'}]}
 ];
 const weekDescriptions=['Tuần này bạn cần lo những khoản thiết yếu đầu tiên.','Những khoản mong muốn bắt đầu xuất hiện. Bạn sẽ ưu tiên điều gì?','Một biến cố bất ngờ sẽ thử sức quỹ khẩn cấp của bạn.','Bạn cần về đích mà vẫn đảm bảo nhu cầu thiết yếu.'];
-let state={stage:'welcome',view:'decision',allocation:[...initial],active:0,selection:null,justResolved:false,recap:false,entries:[],history:[],accounts:{everyday:income,savings:0,investment:0},debt:0,spent:0,byCategory:{needs:0,wants:0,future:0}};
+let state={stage:'welcome',view:'decision',allocation:[...initial],active:0,selection:null,justResolved:false,recap:false,entries:[],history:[],accounts:{everyday:income,savings:0,investment:0},debt:0,spent:0,byCategory:{needs:0,wants:0,future:0},runId:null,ledgerTransactions:[]};
 function budgetTotals(){const a=state.allocation;const needs=a[0]+a[1]+a[2],wants=a[4],future=a[3]+a[5];const allocated=needs+wants+future;return {needs,wants,future,allocated,gap:income-allocated,unallocated:Math.max(0,income-allocated),over:allocated>income}}
 function save(){try{localStorage.setItem(STORAGE,JSON.stringify(state))}catch(e){} try{if(window.parent!==window)window.parent.postMessage({kind:"finsmart-moneylab-progress",stage:state.stage,active:state.active,finished:state.stage==="finished"},window.location.origin)}catch(e){}}
 function load(){try{let v=JSON.parse(localStorage.getItem(STORAGE)||'null');if(!v||!Array.isArray(v.allocation)||v.allocation.length!==6||!v.accounts||!Array.isArray(v.entries)||v.active<0||v.active>12||!['welcome','budget','challenge','finished'].includes(v.stage))return;state=v;}catch(e){}}
@@ -100,23 +105,133 @@ function renderNestedDonut(containerId,targetGroups,actualGroups,description,nor
   const percentText=`${g.name} (${g.percent}%)`;
   return `<path class="slice-guide" stroke="${g.color}" d="M ${g.anchorX.toFixed(1)} ${g.anchorY.toFixed(1)} L ${elbow} ${g.y.toFixed(1)}"/><circle cx="${g.anchorX.toFixed(1)}" cy="${g.anchorY.toFixed(1)}" r="3.8" fill="${g.color}"/><text class="outside-label" x="${x}" y="${(g.y+5).toFixed(1)}" text-anchor="${anchor}">${percentText}</text>`;
  }).join('');
- const warning=normalized?'<p class="muted normalization-msg">Ngân sách vượt thu nhập. Vòng ngoài được chuẩn hóa theo tổng phân bổ; nhãn phần trăm vẫn tính trên thu nhập 8 triệu đồng.</p>':'';
- $(containerId).innerHTML=`<svg viewBox="0 0 820 540" role="img" aria-label="${description}" xmlns="http://www.w3.org/2000/svg"><circle cx="${cx}" cy="${cy}" r="${rings.outer.radius}" fill="none" stroke="#eef3ef" stroke-width="${rings.outer.width}"/><circle cx="${cx}" cy="${cy}" r="${rings.inner.radius}" fill="none" stroke="#eef3ef" stroke-width="${rings.inner.width}"/>${inner.slices}${outer.slices}<circle cx="${cx}" cy="${cy}" r="78" fill="white"/><text class="center-value" x="${cx}" y="${cy-4}" text-anchor="middle">50 / 30 / 20</text><text class="center-caption" x="${cx}" y="${cy+19}" text-anchor="middle">Gợi ý</text>${innerText}${outerText}</svg><div class="ring-key"><span><i class="inner"></i>Vòng trong: Gợi ý 50/30/20</span><span><i class="outer"></i>Vòng ngoài: Ngân sách của bạn</span></div>${warning}`;
+ const warning=normalized?`<p class="muted normalization-msg">${containerId==='reviewDonut'?'Một phần chi tiêu đã dùng tiền vay. Tổng các nhóm cao hơn thu nhập ban đầu; vòng ngoài được chuẩn hóa theo tổng số tiền thể hiện, còn phần trăm trên nhãn vẫn tính trên 8 triệu đồng.':'Ngân sách vượt thu nhập. Vòng ngoài được chuẩn hóa theo tổng phân bổ; nhãn phần trăm vẫn tính trên thu nhập 8 triệu đồng.'}</p>`:'';
+ $(containerId).innerHTML=`<svg viewBox="0 0 820 540" role="img" aria-label="${description}" xmlns="http://www.w3.org/2000/svg"><circle cx="${cx}" cy="${cy}" r="${rings.outer.radius}" fill="none" stroke="#eef3ef" stroke-width="${rings.outer.width}"/><circle cx="${cx}" cy="${cy}" r="${rings.inner.radius}" fill="none" stroke="#eef3ef" stroke-width="${rings.inner.width}"/>${inner.slices}${outer.slices}<circle cx="${cx}" cy="${cy}" r="78" fill="white"/><text class="center-value" x="${cx}" y="${cy-4}" text-anchor="middle">50 / 30 / 20</text><text class="center-caption" x="${cx}" y="${cy+19}" text-anchor="middle">Gợi ý</text>${innerText}${outerText}</svg><div class="ring-key"><span><i class="inner"></i>Vòng trong: Gợi ý 50/30/20</span><span><i class="outer"></i>Vòng ngoài: ${containerId==='reviewDonut'?'Thực tế hiện tại':'Ngân sách của bạn'}</span></div>${warning}`;
 }
 
 function donutGroups(b){const pct=v=>Math.round(v/income*100);return [{name:'Thiết yếu',amount:b.needs,color:colours.needs,displayPercent:pct(b.needs)},{name:'Mong muốn',amount:b.wants,color:colours.wants,displayPercent:pct(b.wants)},{name:'Tiết kiệm',amount:b.future,color:colours.future,displayPercent:pct(b.future)},{name:'Chưa chia',amount:b.unallocated,color:colours.unallocated,displayPercent:pct(b.unallocated)}]}
 function renderBudgetDonut(id){const b=budgetTotals();renderNestedDonut(id,[{name:'Thiết yếu',amount:4000000,color:colours.needs,displayPercent:50},{name:'Mong muốn',amount:2400000,color:colours.wants,displayPercent:30},{name:'Tiết kiệm',amount:1600000,color:colours.future,displayPercent:20}],donutGroups(b),`So sánh gợi ý 50 30 20 với ngân sách: thiết yếu ${Math.round(b.needs/income*100)}%, mong muốn ${Math.round(b.wants/income*100)}%, tiết kiệm ${Math.round(b.future/income*100)}%`,b.over)}
-function renderBudget(){renderBudgetDonut('comparisonDonut');$('budgetControls').innerHTML=state.allocation.map((amount,i)=>`<div class="budget-item"><label for="budget${i}"><span>${budgetIcons[i]} ${budgetLabels[i]}</span><b>${fmt(amount)}</b></label><input type="range" id="budget${i}" value="${amount}" min="0" max="8000000" step="100000" oninput="changeBudget(${i},this.value)"></div>`).join('');const b=budgetTotals();$('budgetTotals').className=b.over?'warning':'hint';$('budgetTotals').textContent=b.over?`Bạn đang phân bổ vượt thu nhập ${fmt(-b.gap)}. Hãy điều chỉnh trước khi bắt đầu.`:`Đã phân bổ ${fmt(b.allocated)} / ${fmt(income)}. Còn ${fmt(b.gap)} chưa phân bổ, tiền này vẫn ở tài khoản thanh toán.`;$('confirmBudget').disabled=b.over;const p=Math.round(b.future/income*100);$('budgetExplanation').textContent=`Bạn dành ${p}% thu nhập cho tiết kiệm và đầu tư, so với gợi ý 20%. Tiền tiết kiệm và đầu tư không phải chi phí sinh hoạt. Bạn có thể thử nhiều cách phân bổ.`;save()}
+function renderBudget(){renderBudgetDonut('comparisonDonut');$('budgetControls').innerHTML=state.allocation.map((amount,i)=>`<div class="budget-item"><label for="budget${i}"><span>${budgetIcons[i]} ${budgetLabels[i]}</span><b>${fmt(amount)}</b></label><input type="range" id="budget${i}" value="${amount}" min="0" max="8000000" step="100000" oninput="changeBudget(${i},this.value)"></div>`).join('');const b=budgetTotals();$('budgetTotals').className=b.over?'warning':'hint';$('budgetTotals').textContent=b.over?`Bạn đang phân bổ vượt thu nhập ${fmt(-b.gap)}. Hãy điều chỉnh trước khi bắt đầu.`:`Đã phân bổ ${fmt(b.allocated)} / ${fmt(income)}. Còn ${fmt(b.gap)} chưa phân bổ, tiền này vẫn ở tài khoản thanh toán.`;$('confirmBudget').disabled=b.over||!!pendingAction||(connected&&!ledgerConnected);const p=Math.round(b.future/income*100);$('budgetExplanation').textContent=`Bạn dành ${p}% thu nhập cho tiết kiệm và đầu tư, so với gợi ý 20%. Tiền tiết kiệm và đầu tư không phải chi phí sinh hoạt. Bạn có thể thử nhiều cách phân bổ.`;save()}
 function changeBudget(i,value){state.allocation[i]=Math.max(0,Math.min(income,Math.round(Number(value)/100000)*100000));renderBudget()}
-function beginChallenge(){if(budgetTotals().over)return;const a=state.allocation;state.accounts={everyday:income-a[3]-a[5],savings:a[3],investment:a[5]};state.debt=0;state.spent=0;state.byCategory={needs:0,wants:0,future:0};state.active=0;state.entries=[];state.history=[];state.selection=null;state.justResolved=false;state.recap=false;state.view='decision';stage('challenge');openDashboard('decision');renderChallenge()}
+function beginChallenge(){
+ if(budgetTotals().over || pendingAction) return;
+ if(connected){
+  if(!ledgerConnected){$('budgetTotals').textContent='Đang kết nối tài khoản ảo chung. Vui lòng thử lại.';return;}
+  if(!state.runId)state.runId=newRunId();
+  const op={id:state.runId+':start',runId:state.runId,action:'start',savings:state.allocation[3],investment:state.allocation[5]};
+  dispatchLedger(op);
+  return;
+ }
+ // Standalone preview: use local demonstration balances when there is no parent FinSmart app.
+ const a=state.allocation;
+ state.accounts={everyday:income-a[3]-a[5],savings:a[3],investment:a[5]};
+ state.debt=0;startChallengeAfterConfirmation();
+}
+function startChallengeAfterConfirmation(){
+ state.spent=0;state.byCategory={needs:0,wants:0,future:0};
+ state.active=0;state.entries=[];state.history=[];
+ state.selection=null;state.justResolved=false;state.recap=false;state.view='decision';
+ stage('challenge');openDashboard('decision');renderChallenge();
+}
+function dispatchLedger(op){
+ if(pendingAction || !connected || !ledgerConnected)return;
+ pendingAction=op;
+ if(op.action==='start'){
+   $('confirmBudget').disabled=true;
+   $('budgetTotals').textContent='Đang ghi chuyển tiền vào tài khoản ảo chung...';
+ }else{
+   $('confirmChoice').disabled=true;
+   $('decisionFeedback').classList.remove('hidden');
+   $('decisionFeedback').textContent='Đang ghi quyết định vào tài khoản ảo chung...';
+ }
+ window.parent.postMessage({kind:'finsmart-ledger-action',op},location.origin);
+}
+function acceptSharedLedger(snapshot){
+ if(!snapshot || !snapshot.accounts)return;
+ ledgerConnected=true;
+ state.accounts={...snapshot.accounts};
+ state.debt=Number(snapshot.debt)||0;
+ state.ledgerTransactions=Array.isArray(snapshot.transactions)?snapshot.transactions:[];
+ if(state.stage==='welcome'){
+   const intro=$('accountIntro');
+   intro.textContent='Tài khoản chung hiện có: thanh toán '+fmt(state.accounts.everyday)+', tiết kiệm '+fmt(state.accounts.savings)+', đầu tư '+fmt(state.accounts.investment)+'. Nợ ảo: '+fmt(state.debt)+'.';
+   $('nextSalary').classList.toggle('hidden',!snapshot.currentChallengeRun||snapshot.lastSalaryForRun===snapshot.currentChallengeRun);
+ }else if(state.stage==='budget'){
+   const b=budgetTotals();
+   $('confirmBudget').disabled=b.over || !!pendingAction;
+ }else if(state.stage==='challenge'){
+   if(state.view==='budget')renderBudgetReview();
+   else if(state.view==='dashboard')renderDashboard();
+   else if(state.recap)stats('recapStats');
+   else stats('runningStats');
+ }else if(state.stage==='finished')stats('finalStats');
+ save();
+}
+function onLedgerAck(data){
+ const op=pendingAction;
+ if(!op || data.id!==op.id)return;
+ pendingAction=null;
+ if(data.snapshot)acceptSharedLedger(data.snapshot);
+ if(!data.ok){
+  if(op.action==='salary'){
+   $('salaryNotice').classList.remove('hidden');
+   $('salaryNotice').textContent=data.error||'Chưa thể nhận lương mới.';
+   $('nextSalary').disabled=false;
+  } else if(op.action==='start'){
+   state.runId=null;
+   $('budgetTotals').className='warning';
+   $('budgetTotals').textContent=data.error||'Không thể áp dụng kế hoạch.';
+   $('confirmBudget').disabled=false;
+  }else{
+   $('decisionFeedback').classList.remove('hidden');
+   $('decisionFeedback').textContent=data.error||'Không thể ghi chi tiêu.';
+   $('confirmChoice').disabled=false;
+  }
+  save();return;
+ }
+ if(op.action==='salary'){
+   $('salaryNotice').classList.remove('hidden');
+   $('salaryNotice').textContent='Đã nhận 8 triệu đồng lương tháng mới trong tài khoản ảo chung. Hãy lập ngân sách cho tháng này.';
+   stepBudget();return;
+ }
+ if(op.action==='start'){
+   startChallengeAfterConfirmation();
+   return;
+ }
+ if(op.action==='choice')completeChoice(data.breakdown||{});
+}
 function record(entry){state.history.push(entry);save()}
-function applyChoice(){const d=decisions[state.active],c=d.choices[state.selection];if(!c||state.justResolved)return;let remaining=c.cost,fromSavings=0,borrowed=0;
- if(c.funding==='loan'){borrowed=remaining;state.debt+=borrowed;remaining=0}
- else if(c.funding==='savings'){fromSavings=Math.min(remaining,state.accounts.savings);state.accounts.savings-=fromSavings;remaining-=fromSavings;}
- if(remaining>0){const cash=Math.min(remaining,state.accounts.everyday);state.accounts.everyday-=cash;remaining-=cash;}
- if(remaining>0){const s=Math.min(remaining,state.accounts.savings);state.accounts.savings-=s;fromSavings+=s;remaining-=s;}
- if(remaining>0){state.debt+=remaining;borrowed+=remaining;remaining=0;}
- state.spent+=c.cost;state.byCategory[c.category]+=c.cost;const item={week:d.week,title:d.title,choice:c.label,cost:c.cost,category:c.category,fromSavings,borrowed,explain:c.explain,accounts:{...state.accounts},spent:state.spent,debt:state.debt};state.entries.push(item);record(item);state.justResolved=true;renderChallenge()}
+function applyChoice(){
+ const d=decisions[state.active],c=d&&d.choices[state.selection];
+ if(!c||state.justResolved||pendingAction)return;
+ if(connected){
+  if(!ledgerConnected){$('decisionFeedback').textContent='Chưa kết nối tài khoản ảo. Vui lòng thử lại.';return;}
+  dispatchLedger({id:state.runId+':choice:'+state.active,runId:state.runId,
+     action:'choice',step:state.active,cost:c.cost,funding:c.funding||'everyday',category:c.category});
+  return;
+ }
+ // Standalone preview without original FinSmart app.
+ let remaining=c.cost,fromSavings=0,borrowed=0,fromEveryday=0;
+ if(c.funding==='loan'){borrowed=remaining;state.debt+=borrowed;remaining=0;}
+ else if(c.funding==='savings'){
+  fromSavings=Math.min(remaining,state.accounts.savings);
+  state.accounts.savings-=fromSavings;remaining-=fromSavings;
+ }
+ if(remaining){fromEveryday=Math.min(remaining,state.accounts.everyday);state.accounts.everyday-=fromEveryday;remaining-=fromEveryday;}
+ if(remaining){const used=Math.min(remaining,state.accounts.savings);state.accounts.savings-=used;fromSavings+=used;remaining-=used;}
+ if(remaining){state.debt+=remaining;borrowed+=remaining;}
+ completeChoice({fromSavings,fromEveryday,borrowed,cost:c.cost});
+}
+function completeChoice(breakdown){
+ if(state.justResolved)return;
+ const d=decisions[state.active],c=d.choices[state.selection];
+ const fromSavings=breakdown.fromSavings||0,borrowed=breakdown.borrowed||0;
+ state.spent+=c.cost;state.byCategory[c.category]+=c.cost;
+ const item={week:d.week,title:d.title,choice:c.label,cost:c.cost,category:c.category,
+   fromSavings,borrowed,explain:c.explain,accounts:{...state.accounts},spent:state.spent,debt:state.debt};
+ state.entries.push(item);record(item);
+ state.justResolved=true;renderChallenge();
+}
 function stats(id){const as=state.accounts;$(id).innerHTML=`<div class="stat"><small>Tiền chi tiêu còn lại</small><strong>${fmt(as.everyday)}</strong></div><div class="stat"><small>Quỹ tiết kiệm</small><strong>${fmt(as.savings)}</strong></div><div class="stat"><small>Nợ ảo</small><strong style="color:${state.debt?'#b1463b':''}">${fmt(state.debt)}</strong></div>`}
 function currentWeek(){return state.active>=12?4:decisions[state.active].week}
 function renderChallenge(){const n=state.active,week=state.recap?Math.max(1,Math.ceil(n/3)):currentWeek();$('weekEyebrow').textContent=`TUẦN ${week} / 4 · ${n} / 12 QUYẾT ĐỊNH`;$('weekTitle').textContent=['Tiền nhà, ăn uống và đi lại','Những mong muốn thường ngày','Khi điều bất ngờ xảy ra','Tổng kết tháng đầu tiên'][week-1];$('weekIntro').textContent=weekDescriptions[week-1];$('weekProgress').innerHTML=[1,2,3,4].map(w=>`<span class="${w<week?'done':w===week?'current':''}">${w<week?'✓ ':''}Tuần ${w}</span>`).join('');stats('runningStats');$('weekRecap').classList.toggle('hidden',!state.recap);$('questionPanel').classList.toggle('hidden',state.recap);
@@ -139,10 +254,80 @@ function trendSvg(type){const data=progressData();const W=570,H=280,L=56,R=21,T=
  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${type==='spending'?'Biểu đồ chi tiêu lũy kế từng tuần':'Biểu đồ số dư tiết kiệm từng tuần'}">${g}${drawing}</svg><div class="chart-legend">${legend}</div>`;
 }
 function renderDashboard(){stats('dashboardStats');$('spendingTrend').innerHTML=trendSvg('spending');$('savingTrend').innerHTML=trendSvg('savings');$('decisionHistory').innerHTML=state.entries.length?state.entries.map(e=>`<li><b>Tuần ${e.week} · ${e.title}</b> · ${e.choice} <span class="muted">(${fmt(e.cost)})</span>${e.fromSavings?' · Dùng tiết kiệm '+fmt(e.fromSavings):''}${e.borrowed?' · Vay '+fmt(e.borrowed):''}</li>`).join(''):'<li>Chưa có quyết định nào.</li>'}
-function renderBudgetReview(){renderBudgetDonut('reviewDonut');const b=budgetTotals();$('reviewBudgetText').textContent=`Nhu cầu thiết yếu ${fmt(b.needs)}, mong muốn ${fmt(b.wants)}, mục tiêu tài chính ${fmt(b.future)}. Đây là kế hoạch ban đầu. Các khoản chi thực tế có thể khác kế hoạch khi bạn đưa ra quyết định.`}
+function actualAllocationTotals(){
+ // The shared account ledger is authoritative. Include spending from the original
+ // FinSmart accounts, not only decisions within this challenge.
+ const a=state.accounts;
+ const tx=connected?state.ledgerTransactions:state.entries.map(e=>({type:'expense',amount:e.cost,category:e.category}));
+ const spent=tx.filter(t=>t.type==='expense').reduce((tot,t)=>{
+   const n=Number(t.amount)||0;
+   if(t.category==='needs')tot.needs+=n;
+   else if(t.category==='wants')tot.wants+=n;
+   else if(t.category==='future')tot.futureSpent+=n;
+   else tot.other+=n;
+   return tot;
+ },{needs:0,wants:0,futureSpent:0,other:0});
+ const future=a.savings+a.investment+spent.futureSpent;
+ const unallocated=a.everyday;
+ const total=spent.needs+spent.wants+spent.other+future+unallocated;
+ return {...spent,future,unallocated,total,borrowed:state.debt};
+}
+function renderBudgetReview(){
+ const b=actualAllocationTotals();
+ const pct=v=>Math.round(v/income*100);
+ const target=[
+  {name:'Thiết yếu',amount:4000000,color:colours.needs,displayPercent:50},
+  {name:'Mong muốn',amount:2400000,color:colours.wants,displayPercent:30},
+  {name:'Tiết kiệm',amount:1600000,color:colours.future,displayPercent:20}
+ ];
+ const actual=[
+  {name:'Thiết yếu',amount:b.needs,color:colours.needs,displayPercent:pct(b.needs)},
+  {name:'Mong muốn',amount:b.wants,color:colours.wants,displayPercent:pct(b.wants)},
+  {name:'Tiết kiệm',amount:b.future,color:colours.future,displayPercent:pct(b.future)},
+  {name:'Chi khác',amount:b.other,color:'#d18c62',displayPercent:pct(b.other)},
+  {name:'Tiền còn',amount:b.unallocated,color:colours.unallocated,displayPercent:pct(b.unallocated)}
+ ];
+ renderNestedDonut('reviewDonut',target,actual,
+  `Phân bổ tài chính trực tiếp sau ${state.entries.length} quyết định: đã chi thiết yếu ${pct(b.needs)}%, mong muốn ${pct(b.wants)}%, số dư tiết kiệm và đầu tư ${pct(b.future)}%, còn tiền mặt ${pct(b.unallocated)}%`,
+  b.total>income);
+ const week=state.entries.length?state.entries[state.entries.length-1].week:1;
+ $('reviewBudgetText').innerHTML=
+  `<b>Đã cập nhật sau ${state.entries.length}/12 quyết định (tuần ${week}).</b> `+
+  `Đã chi thiết yếu: <b>${fmt(b.needs)} (${pct(b.needs)}%)</b>. `+
+  `Đã chi mong muốn: <b>${fmt(b.wants)} (${pct(b.wants)}%)</b>. `+
+  (b.other?`Chi khác chưa phân loại: <b>${fmt(b.other)} (${pct(b.other)}%)</b>. `:'')+
+  `Tiết kiệm, đầu tư và mục tiêu học tập: <b>${fmt(b.future)} (${pct(b.future)}%)</b>. `+
+  `Tiền thanh toán còn lại: <b>${fmt(b.unallocated)} (${pct(b.unallocated)}%)</b>. `+
+  (b.futureSpent?`<br>Trong nhóm mục tiêu, bạn đã chi <b>${fmt(b.futureSpent)}</b> cho học tập; đây là tiền đã chi, không phải số dư tài khoản. `:'')+
+  (b.borrowed?`<br><b>Nợ ảo đang có: ${fmt(state.debt)}</b>; tiền vay có thể làm tổng phần trăm vượt 100%. `:'')+
+  `<br><span>Đây là diễn biến thực tế của thử thách đến lúc này, <b>không phải kế hoạch chi tiêu dự kiến cho cả tháng</b>. Số dư tiết kiệm/đầu tư là tài sản hiện có; chi cho học tập là khoản đã sử dụng.</span>`;
+}
 function finish(){stage('finished');stats('finalStats');$('finalSpendingChart').innerHTML=trendSvg('spending');$('finalSavingChart').innerHTML=trendSvg('savings');const a=state.accounts,net=a.everyday+a.savings+a.investment-state.debt;$('finalFeedback').innerHTML=`<b>Tổng chi tiêu:</b> ${fmt(state.spent)} trên ${fmt(income)} thu nhập đầu tháng.<br><b>Giá trị tài sản ròng ảo:</b> ${fmt(net)} (tiền mặt + tiết kiệm + đầu tư - nợ).<br>${state.debt?'Bạn phải vay thêm trong mô phỏng. Thử giảm một vài khoản mong muốn hoặc tăng dự phòng.':'Bạn không phát sinh khoản vay mới trong mô phỏng. Hãy xem lại lựa chọn nào giúp giữ dự phòng tốt nhất.'}`;save()}
-function restart(){try{localStorage.removeItem(STORAGE)}catch(e){}state={stage:'welcome',view:'decision',allocation:[...initial],active:0,selection:null,justResolved:false,recap:false,entries:[],history:[],accounts:{everyday:income,savings:0,investment:0},debt:0,spent:0,byCategory:{needs:0,wants:0,future:0}};stage('welcome')}
+function restart(){
+ if(connected && !window.confirm('Thử thách sẽ bắt đầu lại, nhưng số dư và nợ trong tài khoản chung sẽ không tự đặt lại. Bạn có muốn tiếp tục?'))return;
+ try{localStorage.removeItem(STORAGE)}catch(e){}
+ state={stage:'welcome',view:'decision',allocation:[...initial],active:0,selection:null,
+   justResolved:false,recap:false,entries:[],history:[],accounts:{...state.accounts},
+   debt:state.debt,spent:0,byCategory:{needs:0,wants:0,future:0},runId:null,
+   ledgerTransactions:state.ledgerTransactions||[]};
+ stage('welcome');
+}
+$('nextSalary').onclick=()=>{
+ if(!connected||!ledgerConnected||pendingAction)return;
+ if(!window.confirm('Ghi thêm 8.000.000 ₫ lương tháng mới vào tài khoản chung? Đây là tiền ảo và chỉ được ghi một lần cho tháng tiếp theo.'))return;
+ if(!state.runId)state.runId=newRunId();
+ $('nextSalary').disabled=true;
+ dispatchLedger({id:state.runId+':salary',runId:state.runId,action:'salary'});
+};
 $('startWelcome').onclick=stepBudget;$('budgetBack').onclick=()=>stage('welcome');$('confirmBudget').onclick=beginChallenge;$('confirmChoice').onclick=applyChoice;$('nextChoice').onclick=advance;$('continueWeek').onclick=continueWeek;$('tabDecision').onclick=()=>openDashboard('decision');$('tabDashboard').onclick=()=>openDashboard('dashboard');$('tabBudget').onclick=()=>openDashboard('budget');$('recapCharts').onclick=()=>openDashboard('dashboard');$('backFromChart').onclick=()=>openDashboard('decision');$('backFromBudget').onclick=()=>openDashboard('decision');$('tryAgain').onclick=restart;$('viewFinalChoices').onclick=()=>{$('finalChoices').classList.toggle('hidden');$('finalChoices').innerHTML=state.entries.map(e=>`<li>Tuần ${e.week}: ${e.title} · ${e.choice} (${fmt(e.cost)})</li>`).join('')};
+if(connected){
+ window.addEventListener('message',event=>{
+  if(event.source!==window.parent || event.origin!==location.origin || !event.data)return;
+  if(event.data.kind==='finsmart-ledger-snapshot')acceptSharedLedger(event.data.snapshot);
+  else if(event.data.kind==='finsmart-ledger-ack')onLedgerAck(event.data);
+ });
+ window.parent.postMessage({kind:'finsmart-ledger-ready'},location.origin);
+}
 load();stage(state.stage);if(state.stage==='budget')renderBudget();if(state.stage==='challenge'){openDashboard(state.view||'decision');renderChallenge()}if(state.stage==='finished')finish();
 if(window.parent!==window){document.body.classList.add('embedded');const sendHeight=()=>{try{window.parent.postMessage({kind:'finsmart-moneylab-height',height:document.documentElement.scrollHeight},window.location.origin)}catch(e){}};if(typeof ResizeObserver!=='undefined'){new ResizeObserver(sendHeight).observe(document.body)}window.addEventListener('load',sendHeight);window.addEventListener('resize',sendHeight);sendHeight();}
 </script></body></html>
