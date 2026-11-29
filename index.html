@@ -399,4 +399,5 @@ const originalRender=render;
 render=function(){if(state.page==='topicJourney'||state.page==='gardenProgress'){document.getElementById('appview').innerHTML=state.page==='topicJourney'?topicJourney():gardenProgress();}else originalRender();document.body.classList.toggle('garden-is-home',state.page==='home');document.getElementById('garden-header').innerHTML=gardenHeader();try{localStorage.setItem('finsmart-garden-v1',JSON.stringify({trackDone:state.trackDone,completed:state.completed}));}catch(e){}};
 
 render();
-</script></body></html>
+</script><script src="./moneylab-integration.js"></script>
+</body></html>
